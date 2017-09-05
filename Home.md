@@ -7,32 +7,31 @@ Project assumes implementation of distances calculator tool, designed to calcula
 
 ## Input
 
-2 Sets of numeric vectors.
-First set is called “Query Vectors”.
-Second set is called “Dataset Vectors”.
+* 2 Sets of numeric vectors.
+  * First set is called “Query Vectors”.
+  * Second set is called “Dataset Vectors”.
 
-Vectors’ coordinates default type is float
-All the vectors have same length, default is 512
-Default count of query vectors is 1024
-Default count of dataset vectors is 1024
+* Vectors’ coordinates default type is float
+* All the vectors have same length, default is 512
+* Default count of query vectors is 1024
+* Default count of dataset vectors is 1024
 
 Query and dataset vectors should be initialized following this 2 approaches:
 * By input .csv files for query vectors / dataset vectors separately (csv is the simplest format for data-table representation, each row corresponds to a single vector).
-* * if query vectors csv file is provided, the content should precisely match with provided query vectors count/length, otherwise exit with corresponding error message.
-* * if dataset vectors csv file is provided, the content should precisely match with provided dataset vectors count/length, otherwise exit with corresponding error message. 
+  * if query vectors csv file is provided, the content should precisely match with provided query vectors count/length, otherwise exit with corresponding error message.
+  * if dataset vectors csv file is provided, the content should precisely match with provided dataset vectors count/length, otherwise exit with corresponding error message. 
 NOTE: this input method will be helpful for writing fixed test-cases with specific input vectors, which can serve as regression test-cases throughout the development process.
 * If there is no query vectors and/or dataset vectors csv file(s) provided, corresponding vectors should be randomly generated.
 
-
 ## Output
 
-Runtime details 
-each calculation phase runtime
-total runtime
+* Runtime details 
+  * each calculation phase runtime
+  * total runtime
 
-Distances matrix, containing distances of each query vector from every dataset vector. 
+* Distances matrix, containing distances of each query vector from every dataset vector. 
 
-Distance metrics: L1, L2, Hamming.
+* Distance metrics: L1, L2, Hamming.
 
 ## Components
 
@@ -62,13 +61,13 @@ Results validation can be enabled/disabled (default is disabled) by specific com
 Try to use **“Top down”** approach. Design, then implement!
 
 * Do a step by step implementation, and commit every step you do!
-*** Every committed version of code must pass the compilation!**
+* ** Every committed version of code must pass the compilation!**
 * Write complete commit messages, describe current changes!
 * There can be empty functions, classes committed, with TODO marks.
 * Do not commit temp files, and build results.
 
-Keep code **clean, readable** and use same **indentation** for all the code.
+Keep code **clean**, **readable** and use same **indentation** for all the code.
 
-Write **doxygen **comments for all the header files and their components! 
+Write **doxygen** comments for all the header files and their components! 
 Write comments for hard parts of implementation as well.
 If not familiar with doxygen, provide an hour to study it (believe me, you will thank me later).
