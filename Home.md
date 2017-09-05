@@ -20,17 +20,15 @@ Query and dataset vectors should be initialized following this 2 approaches:
 * By input .csv files for query vectors / dataset vectors separately (csv is the simplest format for data-table representation, each row corresponds to a single vector).
   * if query vectors csv file is provided, the content should precisely match with provided query vectors count/length, otherwise exit with corresponding error message.
   * if dataset vectors csv file is provided, the content should precisely match with provided dataset vectors count/length, otherwise exit with corresponding error message. 
-NOTE: this input method will be helpful for writing fixed test-cases with specific input vectors, which can serve as regression test-cases throughout the development process.
+  * NOTE: this input method will be helpful for writing fixed test-cases with specific input vectors, which can serve as regression test-cases throughout the development process.
 * If there is no query vectors and/or dataset vectors csv file(s) provided, corresponding vectors should be randomly generated.
 
 ## Output
 
 * Runtime details 
-  * each calculation phase runtime
-  * total runtime
-
+  * Each calculation phase runtime
+  * Total runtime
 * Distances matrix, containing distances of each query vector from every dataset vector. 
-
 * Distance metrics: L1, L2, Hamming.
 
 ## Components
